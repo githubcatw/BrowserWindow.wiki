@@ -1,4 +1,4 @@
-Starting from 1.1 you can additionally customize your windows by adding settings that are only present on selected platforms. Currently the only supported platform for this is Android.
+Starting from 1.1 you can additionally customize your windows by adding settings that are only present on some platforms. Currently the only supported platform for this is Android.
 
 To add platform-specific customization, first create a configuration object for each platform you want to customize the window on:
 ```c#
