@@ -23,4 +23,4 @@ window.CustomOpen("https://github.com/githubcatw/BrowserWindow");
 ```
 
 To see the supported settings (with examples) check the wiki pages for the respective platforms:
-- Android
+- [Android](https://github.com/githubcatw/BrowserWindow/wiki/Android-platform-specific-customization)
