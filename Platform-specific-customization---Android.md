@@ -10,3 +10,12 @@ To make the custom tab red:
 // Assuming androidConfig is a BWAndroidConfig
 androidConfig.SetColor(Color.red);
 ```
+To set the same color as the main camera's background (useful in UI apps):
+```c#
+var cam = Camera.main;
+if (cam != null) {
+    androidConfig.SetColor(cam.backgroundColor);
+}
+```
+
+A more complete example can be found in the sample scene: [`OpenColored()`](https://github.com/githubcatw/BrowserWindow/blob/develop/Samples%7E/BWSample/Scripts/BrowserWindowSample.cs#L38)
