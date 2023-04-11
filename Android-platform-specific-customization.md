@@ -71,7 +71,7 @@ _Introduced in Browser Window 1.2._
 
 Sets the start animation of a browser window. Accepts a `BWAndroidAnimations` object.
 
-For more information about animations see the documentation on `BWAndroidConfig.SetAnimations`.
+For more information about animations see [the documentation on BWAndroidAnimations](https://github.com/githubcatw/BrowserWindow/wiki/Android-platform-specific-customization#bwandroidanimations-and-how-android-browser-window-animations-work).
 
 ### Example
 To make the browser window appear by sliding in from the left:
@@ -85,7 +85,7 @@ _Introduced in Browser Window 1.2._
 
 Sets the exit animation of a browser window. Accepts a `BWAndroidAnimations` object.
 
-For more information about animations see the documentation on `BWAndroidConfig.SetAnimations`.
+For more information about animations see [the documentation on BWAndroidAnimations](https://github.com/githubcatw/BrowserWindow/wiki/Android-platform-specific-customization#bwandroidanimations-and-how-android-browser-window-animations-work).
 
 ### Example
 To make the browser window close by sliding out:
